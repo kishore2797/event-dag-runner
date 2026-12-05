@@ -1,0 +1,26 @@
+{
+  "name": "event-dag-runner",
+  "version": "0.1.0",
+  "description": "Zero-dependency Node.js 24 deterministic DAG workflow and event-sourced replay engine.",
+  "type": "module",
+  "main": "./src/dag.mjs",
+  "exports": {
+    ".": "./src/dag.mjs"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/dag.test.mjs"
+  },
+  "keywords": [
+    "dag",
+    "workflow",
+    "event-sourcing",
+    "replay",
+    "topological-sort",
+    "orchestration"
+  ],
+  "author": "Kishore K <kishorek1127@gmail.com>",
+  "license": "MIT"
+}
